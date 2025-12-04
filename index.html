@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz Cumpleaños</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="card" id="card">
+      <h1 class="title">Feliz cumpleaños</h1>
+      <p class="message">Sé que hoy es tu cumpleaños y, aunque hace tiempo que no hablamos —un año o dos quizá— quería escribirte porque fuiste una persona importante en mi vida.</p>
+
+      <p class="message">Espero que te esté yendo muy bien: que hayas podido seguir con lo de Lenguas Modernas si eso era lo que querías, o que estés encontrando caminos que te llenen y te hagan feliz.</p>
+
+      <p class="message">La gata Gemma está toda grande y hermosa; me alegra recordarla y los momentos tranquilos que compartimos.</p>
+
+      <p class="message">Quería decirte además que te deseo lo mejor, mi pirañita: espero que puedas encontrar a alguien que te sepa valorar como yo no supe hacerlo cuando te tuve. Feliz día.</p>
+
+      <p class="message">También quiero desearte una feliz Navidad y un próspero Año Nuevo para ti y tu familia.</p>
+
+      <p class="message">También quería contarte que para marzo del año que viene me gradúo de la carrera —la misma que tú acompañaste el primer año— y voy a seguir formándome. Me ilusiona pensar en lo que viene y en seguir creciendo, siempre con el cariño y la curiosidad que aprendí a valorar a tu lado.</p>
+
+      <p class="note">No busco retomar la relación; solo quería que supieras que te aprecio y que no quería dejar pasar este día sin saludarte. Te deseo lo mejor, siempre.</p>
+
+      <div class="actions">
+        <button id="playBtn" class="btn">Sorpresa</button>
+        <button id="printBtn" class="btn ghost">Imprimir / Guardar</button>
+      </div>
+
+      <div class="signature" id="signature" title="Toca para repetir la firma">
+        <!-- SVG handwritten signature animated by stroke-dashoffset -->
+        <svg viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg" aria-label="Firma Santiago Molina">
+          <g transform="translate(0,20)">
+              <!-- Animated handwritten name as SVG text -->
+              <text id="sigPath" x="400" y="105" text-anchor="middle" font-family="'Dancing Script', 'Pacifico', cursive, system-ui" font-size="72" fill="none" stroke="#7c4dff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">Santiago Molina</text>
+          </g>
+        </svg>
+      </div>
+
+      <footer class="footer">— Santiago Molina</footer>
+    </div>
+  </main>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
